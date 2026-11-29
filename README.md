@@ -1,6 +1,6 @@
 <div align="center">
   <h1>👋 Hi there, I'm Pramana Agung!</h1>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7¢er=true&vCenter=true&width=435&lines=Full-Stack+Developer+from+Indonesia;Passionate+about+Web%2C+Mobile+%26+AI;Linux+Enthusiast+%26+Always+learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7¢er=true&vCenter=true&width=490&lines=Full-Stack+Developer+from+Indonesia;Passionate+about+Web%2C+Mobile+%26+AI;Linux+Enthusiast+%26+Always+learning" alt="Typing SVG" />
 </div>
 
 ---
