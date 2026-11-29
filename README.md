@@ -1,7 +1,6 @@
-<h1 align="center">👋 Hi there, I'm Pramana Agung!</h1>
-
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7¢er=true&width=600&lines=Full-Stack+Developer+from+Indonesia;Passionate+about+Web%2C+Mobile+%26+AI;Linux+Enthusiast+%26+Always+learning" alt="Typing SVG" />
+  <h1>👋 Hi there, I'm Pramana Agung!</h1>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7¢er=true&vCenter=true&width=700&lines=Full-Stack+Developer+from+Indonesia;Passionate+about+Web%2C+Mobile+%26+AI;Linux+Enthusiast+%26+Always+learning" alt="Typing SVG" />
 </div>
 
 ---
@@ -22,17 +21,3 @@ Saya seorang Full-Stack Developer dan mahasiswa Sistem Informasi yang antusias m
 
 #### Languages
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-#### Frontend & Mobile
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-
-#### Backend & API
-![Node.js](
