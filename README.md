@@ -1,10 +1,8 @@
 <h1 align="center">👋 Hi there, I'm Pramana Agung!</h1>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8¢er=true&vCenter=true&width=600&lines=Full-Stack+Web+%26+Mobile+Developer;Linux+Enthusiast;Information+Systems+Student;Builder+of+Undanganku+%26+LTS+Key+Store" alt="Typing SVG" />
-  </a>
-</p>
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7¢er=true&width=600&lines=Full-Stack+Developer+from+Indonesia;Passionate+about+Web%2C+Mobile+%26+AI;Linux+Enthusiast+%26+Always+learning" alt="Typing SVG" />
+</div>
 
 ---
 
